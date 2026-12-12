@@ -1,0 +1,24 @@
+{
+  "DATA": {
+    "https://github.com": {
+      "title_id": "APOL00004",
+      "region": "ALL",
+      "name": "Apollo Save Tool",
+      "version": "01.60",
+      "release": "01-01-2025",
+      "size": 15000000,
+      "min_fw": "5.05",
+      "cover_url": "https://githubusercontent.com"
+    },
+    "https://github.com": {
+      "title_id": "LAPY20001",
+      "region": "ALL",
+      "name": "PS4-Xplorer 2.04",
+      "version": "02.04",
+      "release": "01-01-2025",
+      "size": 12000000,
+      "min_fw": "5.05",
+      "cover_url": "https://pkg-zone.com"
+    }
+  }
+}
