@@ -1,24 +1,24 @@
 {
   "DATA": {
-    "https://github.com": {
-      "title_id": "APOL00004",
+    "https://seu-servidor.com": {
+      "title_id": "CUSA00001",
       "region": "ALL",
-      "name": "Apollo Save Tool",
-      "version": "01.60",
+      "name": "Nome do Pacote 1",
+      "version": "01.00",
       "release": "01-01-2025",
       "size": 15000000,
       "min_fw": "5.05",
-      "cover_url": "https://githubusercontent.com"
+      "cover_url": "https://seu-servidor.com"
     },
-    "https://github.com": {
-      "title_id": "LAPY20001",
+    "https://seu-servidor.com": {
+      "title_id": "CUSA00002",
       "region": "ALL",
-      "name": "PS4-Xplorer 2.04",
-      "version": "02.04",
+      "name": "Nome do Pacote 2",
+      "version": "01.00",
       "release": "01-01-2025",
       "size": 12000000,
       "min_fw": "5.05",
-      "cover_url": "https://pkg-zone.com"
+      "cover_url": "https://seu-servidor.com"
     }
   }
 }
