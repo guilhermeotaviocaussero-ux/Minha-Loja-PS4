@@ -1,0 +1,22 @@
+
+  "DATA": {
+    "https://github.com": {
+      "region": "ALL",
+      "name": "Apollo Save Tool",
+      "version": "01.60",
+      "release": "01-01-2025",
+      "size": 15000000,
+      "min_fw": "5.05",
+      "cover_url": "https://githubusercontent.com"
+    },
+    "https://github.com": {
+      "region": "ALL",
+      "name": "PS4-Xplorer 2.04",
+      "version": "02.04",
+      "release": "01-01-2025",
+      "size": 12000000,
+      "min_fw": "5.05",
+      "cover_url": "https://brewology.com"
+    }
+  }
+}
